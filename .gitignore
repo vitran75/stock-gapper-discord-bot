@@ -1,0 +1,9 @@
+.env
+**/.env
+.scanner_state.json
+.scanner_runtime/
+premarket_gappers_*.json
+__pycache__/
+*.py[cod]
+.venv/
+**/.venv/
